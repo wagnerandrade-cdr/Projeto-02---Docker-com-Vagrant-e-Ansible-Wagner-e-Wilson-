@@ -1,0 +1,14 @@
+# Vagrant
+.vagrant/
+*.log
+
+# Ansible
+*.retry
+.ansible/
+
+# Docker (se houver builds locais)
+*.tar
+
+# Sistema
+.DS_Store
+Thumbs.db
